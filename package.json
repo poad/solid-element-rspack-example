@@ -27,27 +27,27 @@
     "@rsbuild/plugin-solid": "^2.1.1",
     "@rspack/cli": "^2.3.4",
     "@rstest/core": "^0.12.6",
-    "@storybook/addon-docs": "^11.0.0-rc.0",
+    "@storybook/addon-docs": "^11.0.1",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@types/node": "^26.6.10",
     "babel-preset-solid": "^1.9.19",
     "eslint-plugin-solid": "^0.20.1",
-    "eslint-plugin-storybook": "^11.0.0-rc.0",
+    "eslint-plugin-storybook": "^11.0.1",
     "globals": "^17.14.0",
     "happy-dom": "^21.0.4",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "solid-loader": "^1.0.1",
     "storybook": "^11.0.0-rc.0",
-    "storybook-solidjs-vite": "^11.0.0-next-20261117161333",
+    "storybook-solidjs-vite": "^11.0.0",
     "typescript": "^7.0.2",
     "vite": "^8.3.8"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.25.1",
+      "version": "12.26.0",
       "onFail": "download"
     },
     "runtime": {

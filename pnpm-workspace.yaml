@@ -63,6 +63,11 @@ minimumReleaseAgeExclude:
   - '@rspack/core@2.3.4'
   - '@solidjs/element@2.0.2'
   - cross-spawn@7.1.0
+  - '@storybook/addon-docs@11.0.1'
+  - '@storybook/builder-vite@11.0.0'
+  - eslint-plugin-storybook@11.0.1
+  - node@26.14.0
+  - storybook-solidjs-vite@11.0.0
 
 overrides:
   chokidar: '>=5'
