@@ -22,7 +22,7 @@
     "solid-js": "^2.0.5"
   },
   "devDependencies": {
-    "@rsbuild/core": "^2.3.5",
+    "@rsbuild/core": "^2.3.6",
     "@rsbuild/plugin-babel": "^2.1.0",
     "@rsbuild/plugin-solid": "^2.1.1",
     "@rspack/cli": "^2.3.4",
