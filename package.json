@@ -17,9 +17,9 @@
   },
   "dependencies": {
     "@solidjs/element": "^2.0.2",
-    "@solidjs/web": "^2.0.4",
+    "@solidjs/web": "^2.0.5",
     "component-register": "^0.8.8",
-    "solid-js": "^2.0.4"
+    "solid-js": "^2.0.5"
   },
   "devDependencies": {
     "@rsbuild/core": "^2.3.5",
