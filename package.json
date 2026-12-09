@@ -22,10 +22,10 @@
     "solid-js": "^2.0.5"
   },
   "devDependencies": {
-    "@rsbuild/core": "^2.3.6",
+    "@rsbuild/core": "^2.3.7",
     "@rsbuild/plugin-babel": "^2.1.0",
     "@rsbuild/plugin-solid": "^2.1.1",
-    "@rspack/cli": "^2.3.4",
+    "@rspack/cli": "^2.3.5",
     "@rstest/core": "^0.12.6",
     "@storybook/addon-docs": "^11.0.1",
     "@testing-library/dom": "^10.4.2",
@@ -34,12 +34,12 @@
     "babel-preset-solid": "^1.9.19",
     "eslint-plugin-solid": "^0.20.1",
     "eslint-plugin-storybook": "^11.0.1",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "happy-dom": "^21.0.4",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
     "solid-loader": "^1.0.1",
-    "storybook": "^11.0.0-rc.3",
+    "storybook": "^11.0.0",
     "storybook-solidjs-vite": "^11.0.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.0"
