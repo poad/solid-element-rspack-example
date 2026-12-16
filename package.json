@@ -22,10 +22,10 @@
     "solid-js": "^2.0.5"
   },
   "devDependencies": {
-    "@rsbuild/core": "^2.3.8",
+    "@rsbuild/core": "^2.3.9",
     "@rsbuild/plugin-babel": "^2.1.0",
     "@rsbuild/plugin-solid": "^2.1.1",
-    "@rspack/cli": "^2.3.6",
+    "@rspack/cli": "^2.3.7",
     "@rstest/core": "^0.12.6",
     "@storybook/addon-docs": "^11.0.3",
     "@testing-library/dom": "^10.4.2",
@@ -42,7 +42,7 @@
     "storybook": "^11.0.2",
     "storybook-solidjs-vite": "^11.0.1",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "devEngines": {
     "packageManager": {
