@@ -17,9 +17,9 @@
   },
   "dependencies": {
     "@solidjs/element": "^2.0.2",
-    "@solidjs/web": "^2.0.5",
+    "@solidjs/web": "^2.0.6",
     "component-register": "^0.8.8",
-    "solid-js": "^2.0.5"
+    "solid-js": "^2.0.6"
   },
   "devDependencies": {
     "@rsbuild/core": "^2.3.10",
@@ -52,7 +52,7 @@
     },
     "runtime": {
       "name": "node",
-      "version": "^26.15.0",
+      "version": "^26.15.1",
       "onFail": "download"
     }
   }
