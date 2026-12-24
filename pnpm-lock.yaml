@@ -223,8 +223,8 @@ importers:
         specifier: ^0.12.6
         version: 0.12.6(happy-dom@21.0.4)
       '@storybook/addon-docs':
-        specifier: ^11.0.6
-        version: 11.0.6(@types/react@19.3.4)(storybook@11.0.6(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.0.7
+        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
       '@testing-library/dom':
         specifier: ^10.4.2
         version: 10.4.2
@@ -241,8 +241,8 @@ importers:
         specifier: ^0.20.1
         version: 0.20.1(eslint@10.17.0)
       eslint-plugin-storybook:
-        specifier: ^11.0.6
-        version: 11.0.6(eslint@10.17.0)(typescript@7.0.2)
+        specifier: ^11.0.7
+        version: 11.0.7(eslint@10.17.0)(typescript@7.0.2)
       globals:
         specifier: ^17.15.0
         version: 17.15.0
@@ -263,10 +263,10 @@ importers:
         version: 1.0.1(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@solidjs/web@2.0.6(solid-js@2.0.6))(solid-js@2.0.6)
       storybook:
         specifier: ^11.0.6
-        version: 11.0.6(@types/react@19.3.4)(react@19.3.1)
+        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
       storybook-solidjs-vite:
         specifier: ^11.0.1
-        version: 11.0.1(@solidjs/web@2.0.6(solid-js@2.0.6))(solid-js@2.0.6)(storybook@11.0.6(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2))
+        version: 11.0.1(@solidjs/web@2.0.6(solid-js@2.0.6))(solid-js@2.0.6)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2))
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -1502,19 +1502,19 @@ packages:
     peerDependencies:
       solid-js: ^2.0.6
 
-  '@storybook/addon-docs@11.0.6':
-    resolution: {integrity: sha512-DI/7vbks1KTszLGNlaBzrNDBSX9//vcdkupFmCsXpSqfFj0HsUWLjceuMa5oWCwAGDIITF9tb0qJILTVOERGfA==}
+  '@storybook/addon-docs@11.0.7':
+    resolution: {integrity: sha512-r+6/ww+RZRhfbQbT1BOxA8w4yLlvtqleNyNF65g3Yi7/Ih9vOoxcQmwj2Yy5ZEPVH5mNlTzxUDJKiRFQCbQD3w==}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
-      storybook: ^11.0.6
+      storybook: ^11.0.7
     peerDependenciesMeta:
       '@types/react':
         optional: true
 
-  '@storybook/builder-vite@11.0.6':
-    resolution: {integrity: sha512-Lc+losrw8PT3tzMUAR+RPR4i4YH0GF8Otsz4pJr0IGimx+YqJsw8r68vUG7XqQZpUQHFebHRLOJF+uGll+tmJw==}
+  '@storybook/builder-vite@11.0.7':
+    resolution: {integrity: sha512-rmVtr4oQTgL3M8JQBMPmyMR8ya9QdnHG52nhSHuXFT8lK+FpYwflkdgshoUPXm5JfGomsgX+UeOVaACQ0TzvHg==}
     peerDependencies:
-      storybook: ^11.0.6
+      storybook: ^11.0.7
       vite: ^6.3.0 || ^7.0.0 || ^8.0.0
 
   '@storybook/global@5.0.0':
@@ -1909,8 +1909,8 @@ packages:
   dom-accessibility-api@0.6.3:
     resolution: {integrity: sha512-7ZgogeTnjuHbo+ct10G9Ffp0mif17idi0IyWNVA/wcwcm7NPOD/WEHVP3n7n3MhXqxoIYm8d6MuZohYWIZ4T3w==}
 
-  electron-to-chromium@1.5.508:
-    resolution: {integrity: sha512-DfBuqAC5g5yYB89ZFtyngJbzHHFyM2+P5llLo8NqgMxPAAtbCrZ5JMOu/Jb9Xc8iiXfymzyrz8j7xfM4Zj4JVA==}
+  electron-to-chromium@1.5.511:
+    resolution: {integrity: sha512-QNtMvwPwR+V6o22/rK59BeKI7BQSElZysdRb1jZUEYBMZ1B+5dGm2fVU2u0t0tyteFsu9oVTI41/M37GQpAWcA==}
 
   entities@7.0.1:
     resolution: {integrity: sha512-TWrgLOFUQTH994YUyl1yT4uyavY5nNB5muff+RtWaqNVCAK408b5ZnnbNAUEWLTCpum9w6arT70i1XdQ4UeOPA==}
@@ -1942,8 +1942,8 @@ packages:
       eslint:
         optional: true
 
-  eslint-plugin-storybook@11.0.6:
-    resolution: {integrity: sha512-mgPlctHl1f6OFKp/QpeNfZRRlK+CSsfBeFDu+v3XlNF8IfR3VbvQ/NeZ6jO2hEGlbaNxm6h2tAK79qLlS5XLSA==}
+  eslint-plugin-storybook@11.0.7:
+    resolution: {integrity: sha512-js2DoEQcam320cERayzMyWvFtaYr+ypHydLSltYGqzR0IiF0jf245/S9yReq+SBEvN/MCIuas957KUmcnf7IAw==}
     peerDependencies:
       eslint: '>=8'
 
@@ -2537,8 +2537,8 @@ packages:
       vite-plugin-solid:
         optional: true
 
-  storybook@11.0.6:
-    resolution: {integrity: sha512-aJkDVeXiFmxhNFdlR7XpMg4wHycbTM8Pjn3DFK+s/e3Hh1Y6gj6XjYCNVSQj0SRsTabGAzJKFdrswvxe9uBMqA==}
+  storybook@11.0.7:
+    resolution: {integrity: sha512-3oejecD4iSB2OZEU60J9rETtvFzcUV0B9KunnAqbBDLd8sQLvESdJXNfJzqUNiFVVrpp9UhQ6Qvbj6UVTjXWIg==}
     hasBin: true
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
@@ -3621,20 +3621,20 @@ snapshots:
       seroval-plugins: 1.9.1(seroval@1.9.4)
       solid-js: 2.0.6
 
-  '@storybook/addon-docs@11.0.6(@types/react@19.3.4)(storybook@11.0.6(@types/react@19.3.4)(react@19.3.1))':
+  '@storybook/addon-docs@11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))':
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.3.4)(react@19.3.1)
       '@storybook/icons': 2.2.0(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 11.0.6(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
       unplugin: 2.3.11
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@storybook/builder-vite@11.0.6(storybook@11.0.6(@types/react@19.3.4)(react@19.3.1))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2))':
+  '@storybook/builder-vite@11.0.7(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2))':
     dependencies:
-      storybook: 11.0.6(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)
 
   '@storybook/global@5.0.0': {}
@@ -3922,7 +3922,7 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.44
       caniuse-lite: 1.0.30001834
-      electron-to-chromium: 1.5.508
+      electron-to-chromium: 1.5.511
       node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -3970,7 +3970,7 @@ snapshots:
 
   dom-accessibility-api@0.6.3: {}
 
-  electron-to-chromium@1.5.508: {}
+  electron-to-chromium@1.5.511: {}
 
   entities@7.0.1: {}
 
@@ -4022,7 +4022,7 @@ snapshots:
     optionalDependencies:
       eslint: 10.17.0
 
-  eslint-plugin-storybook@11.0.6(eslint@10.17.0)(typescript@7.0.2):
+  eslint-plugin-storybook@11.0.7(eslint@10.17.0)(typescript@7.0.2):
     dependencies:
       '@typescript-eslint/types': 8.76.0
       '@typescript-eslint/utils': 8.76.0(eslint@10.17.0)(typescript@7.0.2)
@@ -4494,22 +4494,22 @@ snapshots:
 
   source-map-js@1.3.0: {}
 
-  storybook-solidjs-vite@11.0.1(@solidjs/web@2.0.6(solid-js@2.0.6))(solid-js@2.0.6)(storybook@11.0.6(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)):
+  storybook-solidjs-vite@11.0.1(@solidjs/web@2.0.6(solid-js@2.0.6))(solid-js@2.0.6)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)):
     dependencies:
-      '@storybook/builder-vite': 11.0.6(storybook@11.0.6(@types/react@19.3.4)(react@19.3.1))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2))
+      '@storybook/builder-vite': 11.0.7(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2))
       '@storybook/global': 5.0.0
       '@typescript/typescript6': 6.0.2
       '@volar/language-core': 2.4.33
       '@volar/typescript': 2.4.33(typescript@7.0.2)
       semver: 7.8.6
       solid-js: 2.0.6
-      storybook: 11.0.6(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)
     optionalDependencies:
       '@solidjs/web': 2.0.6(solid-js@2.0.6)
       typescript: 7.0.2
 
-  storybook@11.0.6(@types/react@19.3.4)(react@19.3.1):
+  storybook@11.0.7(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.2.0(react@19.3.1)
