@@ -13,13 +13,15 @@ minimumReleaseAgeExclude:
   - '@solidjs/signals@2.0.6'
   - '@solidjs/web@2.0.6'
   - solid-js@2.0.6
-  - minimatch@11.0.10
+  - minimatch@11.0.10 || 11.0.25
+  - '@isaacs/nonrecursive-glob-match@1.1.13'
 
 overrides:
   chokidar: '>=5'
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
-  minimatch@>=11.0.6 <=11.0.9: ^11.0.10
-  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=11.0.0 <11.0.25: ^11.0.25
+  minimatch@>=11.0.6 <=11.0.9: ^11.0.25
+  minimatch@>=7.0.0 <11.0.1: ^11.0.25
   parse5@>=7.0.0 <8.1.1: ^8.1.1
   semver: '>=6'
   seroval@<=1.6.2: ^1.6.3
